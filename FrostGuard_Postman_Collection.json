@@ -1,0 +1,33 @@
+{
+	"info": {
+		"_postman_id": "a805009c-b859-4959-a595-f4f9d60531a4",
+		"name": "FrostGuard IoT Project",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24699195",
+		"_collection_link": "https://www.postman.com/orange-flare-81059/berkay-nayman-iot-project-api/collection/24699195-a805009c-b859-4959-a595-f4f9d60531a4?action=share&source=collection_link&creator=24699195"
+	},
+	"item": [
+		{
+			"name": "Get Truck Status",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://frostguard-api-berkay-ejgycacnbfgye8dw.ukwest-01.azurewebsites.net/api/status",
+					"protocol": "https",
+					"host": [
+						"frostguard-api-berkay-ejgycacnbfgye8dw",
+						"ukwest-01",
+						"azurewebsites",
+						"net"
+					],
+					"path": [
+						"api",
+						"status"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
